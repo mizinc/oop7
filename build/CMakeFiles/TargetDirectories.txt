@@ -1,0 +1,3 @@
+/home/huesos/oop6/build/CMakeFiles/dungeon_async.dir
+/home/huesos/oop6/build/CMakeFiles/edit_cache.dir
+/home/huesos/oop6/build/CMakeFiles/rebuild_cache.dir
